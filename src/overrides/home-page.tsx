@@ -161,8 +161,6 @@ export async function HomePageOverride() {
                   <span className="bg-[#BE5B50]/10 px-2 py-1 text-xs font-semibold text-[#BE5B50]">
                     {String((post.content as any)?.category || 'Press Wire')}
                   </span>
-                  <span>•</span>
-                  <span>{new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span>
                 </div>
                 <h3 className="mt-4 text-xl font-semibold text-[#641B2E]">{post.title}</h3>
                 <p className="mt-3 text-[#8A2D3B]">{excerpt(post.summary)}</p>
